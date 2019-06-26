@@ -10,7 +10,7 @@
 * Create a jump box with specific user credentials to allow access to the web, application and database servers.
 * Log all the commands which are run in the jump box and other EC2 machines for audit.
 
-#### Following is a sample cluster setup 
+#### AWS Cluster 
 ![alt text](https://github.com/saviovettoor/thwrk-assigment/blob/master/image/diagram-1.png "diagram-1")
 
 ### Release Management + Deployment Automation
